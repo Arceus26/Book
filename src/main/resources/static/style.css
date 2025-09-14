@@ -1,0 +1,59 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    padding-top: 70px;
+}
+
+.navbar {
+    background: linear-gradient(to right, #478132, #1e501e);
+    color: white;
+    padding-top: 0.3rem;   /* micșorezi spațiul sus */
+    padding-bottom: 0.3rem; /* micșorezi spațiul jos */
+}
+
+.navbar .navbar-brand, .navbar button {
+    color: white;
+}
+
+.navbar .navbar-brand span {
+    font-size: 1.2rem; /* implicit e cam 1.5rem în Bootstrap */
+}
+
+/*.navbar .btn, .navbar .button1 {*/
+/*    padding: 5px 12px;*/
+/*    font-size: 16px;*/
+/*}*/
+
+.card {
+    border-radius: 15px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.item-image {
+    height: 430px;
+    width: 130%;
+    object-fit: cover;
+}
+
+.button1 {
+    background-color: #1b2a43;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.button2 {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+h2 {
+    text-align: center;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Demo Web</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        button { padding: 10px 20px; font-size: 16px; }
+        #serverMessage { margin-top: 20px; color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+<h1>Bine ai venit pe pagina mea web!</h1>
+
+<button onclick="getServerMessage()">Cere mesaj de la server</button>
+<button onclick="clearM()">Clear message</button>
+
+<div id="serverMessage"></div>
+
+
+
+<script>
+    function getServerMessage() {
+        fetch('/message')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("serverMessage").innerText = data;
+            });
+    }
+
+    function clearM() {
+        document.getElementById('serverMessage').innerText = '';
+    }
+
+</script>
+
+</body>
+</html>
